@@ -25,6 +25,3 @@ Just a developer interested in how things work under the hood. Currently spendin
 ### 🌐 Contact
 * **Telegram:** [Hattori](https://t.me/dndvcx)
 * **Facebook:** [Polnareff Ubermensch](https://www.facebook.com/PolnareffOnGithub)
-
----
-![Stats](https://github-readme-stats.vercel.app/api?username=Polnareff969&show_icons=true&theme=dark&hide_border=true&title_color=00e5ff&text_color=ffffff&icon_color=00e5ff)
