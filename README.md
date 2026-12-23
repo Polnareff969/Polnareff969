@@ -1,6 +1,6 @@
 # Polnareff969
 
-Just a developer interested in how things work under the hood. Currently spending my time exploring Android sensor logic and data visualization.
+Just a developer interested in how things work under the hood. Currently spending my time exploring web development, pentesting, and exploitation.
 
 ### 🛠 Projects
 * **[Gauss](https://github.com/Polnareff969/Gauss)** - A minimalist tool for real-time EMF (Electromagnetic Flux) analysis.
